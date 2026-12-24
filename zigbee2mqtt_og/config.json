@@ -1,6 +1,6 @@
 {
   "name": "Zigbee2MQTT_OG",
-  "version": "2.14.3-1",
+  "version": "2.14.4-1",
   "slug": "zigbee2mqtt_og",
   "description": "Second Zigbee2MQTT instance (unofficial, uses the official images)",
   "breaking_versions": [
